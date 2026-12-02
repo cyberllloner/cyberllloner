@@ -49,5 +49,9 @@ As a regular GNU/Linux user, I volunteer and contribute to the FLOSS movement in
 ---
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=cyberllloner&show_icons=true&theme=radical&hide_border=true&title_color=A855F7&icon_color=A855F7&text_color=c9d1d9&bg_color=0D1117" alt="Hossein's GitHub Stats" />
+
+  <a href="https://gitshine.com/stats/cyberllloner">
+    <img src="https://gitshine.com/card/cyberllloner?theme=dracula&layout=city" alt="cyberllloner's GitHub stats" />
+  </a>
+
 </div>
