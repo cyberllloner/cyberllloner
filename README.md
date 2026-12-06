@@ -50,6 +50,8 @@ As a regular GNU/Linux user, I volunteer and contribute to the FLOSS movement in
 
 <div align="center">
 
+  <a href="https://www.githubstats.tech"><img alt="cyberllloner's GitHub Stats" src="https://www.githubstats.tech/api/card?username=cyberllloner&theme=catppuccin-mocha&size=small&show_name=1&show_grade=1&show_stars=1&show_commits=1&show_prs=1&show_issues=1&show_contributed=1&show_year=1&show_top_repo=1&show_profile=1&show_top_percent=1&contrib_stars=0" /></a>
+
   <a href="https://gitshine.com/stats/cyberllloner">
     <img src="https://gitshine.com/card/cyberllloner?theme=dracula&layout=city" alt="cyberllloner's GitHub stats" />
   </a>
